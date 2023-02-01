@@ -6,3 +6,4 @@
 * 绝对定位相对外层最近一层非static定位的容器
 * rem布局，临界值一般是设计稿边界
 * viewport width=device-width，确定了网页宽度是设备逻辑宽度
+* BFC，相邻box，上下外边距重叠（建议用padding代替margin），float元素无法撑起高度，容器高度塌陷；解决方法，包裹单独BFC，清除浮动方式overflow: hidden;
