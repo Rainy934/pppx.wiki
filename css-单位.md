@@ -4,3 +4,5 @@
 * 响应式布局手段，float布局（BFC），flex布局，grid布局
 * 百分比单位相对，盒子模型相关属性相对父容器的宽高，boder-radius，translate相对自身的宽高
 * 绝对定位相对外层最近一层非static定位的容器
+* rem布局，临界值一般是设计稿边界
+* viewport width=device-width，确定了网页宽度是设备逻辑宽度
