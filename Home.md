@@ -1,1 +1,1 @@
-Welcome to the pppx wiki!
+* hashchange事件，只有location.hash才能触发；popState事件只有浏览器前进后退包括api才会
